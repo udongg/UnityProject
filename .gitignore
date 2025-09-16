@@ -1,0 +1,8 @@
+# まず全部無視
+*
+
+# ただし以下は追跡対象にする
+!Assets/
+!Assets/Editor/
+!Assets/Editor/**
+"Library/" 
